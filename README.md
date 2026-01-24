@@ -122,5 +122,5 @@ Review the final report and presentation created using Gamma.
 
 👤 Author
 
-Sahil Saifi
+Sahil Khan
 Data Analytics Enthusiast | SQL | Python | Power BI
